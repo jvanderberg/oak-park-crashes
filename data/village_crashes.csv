@@ -5033,3 +5033,4 @@ id,date,hour,sev,mode,type,k,a,b,c,hitRun,cause1,cause2,light,weather,surface,co
 35952,2026-11-21,15,O,veh,Parked Motor Vehicle,0,0,0,0,Y,Unable to Determine,Not Applicable,Daylight,Clear,Dry,Stop Sign,41.88544,-87.80474,26 06526,X004463252,1148 Pleasant St,Pleasant St,,N
 35960,2026-11-21,14,O,veh,Parked Motor Vehicle,0,0,0,0,N,Improper Overtaking/Passing,Improper Lane Usage,Daylight,Clear,Dry,No Controls,41.86693,-87.79512,26 06525,X004463259,Fillmore St/S Grove Ave,Fillmore St,Grove Ave,N
 35961,2026-11-21,15,O,veh,Parked Motor Vehicle,0,0,0,0,Y,Driving Skills/Knowledge/Experience,Failing to Reduce Speed to Avoid Crash,Daylight,Clear,Dry,Traffic Signal,41.87979,-87.79498,26 06527,X004463260,812 Madison St,Madison St,,N
+35963,2026-11-22,6,O,veh,Parked Motor Vehicle,0,0,0,0,Y,Not Applicable,Not Applicable,Daylight,Clear,Dry,No Controls,41.88815,-87.77986,26 06534,X004463263,201 Lake St,Lake St,,N
