@@ -1,8 +1,8 @@
 {
 "source": "Village of Oak Park — Traffic Crash Dashboard (Power BI)",
 "url": "https://app.powerbigov.us/view?r=eyJrIjoiMGVkYjlkYzktMDU4ZS00MDFiLThjYjgtZmFjN2JlZjIzYzAyIiwidCI6IjZjOGIyOTRlLTVmZjUtNDJiMi1hM2Q3LWMzYmQ3MGE3OWYyNSJ9",
-"fetchedAt": "2026-12-01T11:33:09.217Z",
-"sourceUpdatedAt": "2026-11-30T13:06:38.277Z",
+"fetchedAt": "2026-12-03T13:36:58.939Z",
+"sourceUpdatedAt": "2026-12-03T13:06:45.640Z",
 "query": "SELECT [Crash Code], [Crash Type], [Crash Mode] FROM [DimCrashType] (model 1737776)",
 "columns": ["Crash Code","Crash Type","Crash Mode"],
 "rows": [
