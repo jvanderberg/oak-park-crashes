@@ -1,8 +1,8 @@
 {
 "source": "Village of Oak Park — Traffic Crash Dashboard (Power BI), published measures",
 "url": "https://app.powerbigov.us/view?r=eyJrIjoiMGVkYjlkYzktMDU4ZS00MDFiLThjYjgtZmFjN2JlZjIzYzAyIiwidCI6IjZjOGIyOTRlLTVmZjUtNDJiMi1hM2Q3LWMzYmQ3MGE3OWYyNSJ9",
-"fetchedAt": "2026-12-06T19:24:02.980Z",
-"sourceUpdatedAt": "2026-12-06T13:07:07.327Z",
+"fetchedAt": "2026-12-08T00:36:56.515Z",
+"sourceUpdatedAt": "2026-12-07T13:06:17.167Z",
 "query": "SELECT [DIM Calendar].[Year], [FactAccidents].[CrashSeverity], [Total Accidents], [Total Injured], [Total Fatals]",
 "columns": ["Year","CrashSeverity","Total Accidents","Total Injured","Total Fatals"],
 "rows": [
@@ -13,6 +13,6 @@
 [2025,"Property Damage",1501,0,0],
 [2026,"Fatal",1,1,1],
 [2026,"Injury",248,293,0],
-[2026,"Property Damage",1373,0,0]
+[2026,"Property Damage",1374,0,0]
 ]
 }
