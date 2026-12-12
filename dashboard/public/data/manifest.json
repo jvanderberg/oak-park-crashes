@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T04:31:38.792Z",
+  "generatedAt": "2026-12-12T04:22:03.417Z",
   "sources": {
     "village": {
       "title": "Village of Oak Park — Traffic Crash Dashboard",
       "url": "https://opendata.oak-park.us/TrafficCrash",
       "apiUrl": "https://app.powerbigov.us/view?r=eyJrIjoiMGVkYjlkYzktMDU4ZS00MDFiLThjYjgtZmFjN2JlZjIzYzAyIiwidCI6IjZjOGIyOTRlLTVmZjUtNDJiMi1hM2Q3LWMzYmQ3MGE3OWYyNSJ9",
       "description": "Every crash on a public roadway inside the Village reported to the Oak Park Police Department since 1 Jan 2024, from the Power BI model behind the Village dashboard. Posted about a week after each crash.",
-      "sourceUpdatedAt": "2026-12-10T13:06:58.520Z",
-      "fetchedAt": "2026-12-11T04:31:27.262Z",
+      "sourceUpdatedAt": "2026-12-11T13:09:45.347Z",
+      "fetchedAt": "2026-12-12T04:21:52.756Z",
       "rows": 5063,
       "firstDate": "2024-01-01",
       "lastDate": "2026-11-29"
@@ -103,7 +103,7 @@
           "layer": "CRASHES__2024",
           "rows": 1423,
           "sourceUpdatedAt": "2026-07-09T19:01:49.751Z",
-          "fetchedAt": "2026-12-11T04:31:33.935Z"
+          "fetchedAt": "2026-12-12T04:21:58.984Z"
         },
         {
           "year": 2025,
@@ -111,7 +111,7 @@
           "layer": "CRASHES___2025",
           "rows": 1369,
           "sourceUpdatedAt": "2026-07-22T14:33:49.382Z",
-          "fetchedAt": "2026-12-11T04:31:37.934Z"
+          "fetchedAt": "2026-12-12T04:22:02.464Z"
         }
       ]
     },

@@ -1,8 +1,8 @@
 {
 "source": "Village of Oak Park — Traffic Crash Dashboard (Power BI)",
 "url": "https://app.powerbigov.us/view?r=eyJrIjoiMGVkYjlkYzktMDU4ZS00MDFiLThjYjgtZmFjN2JlZjIzYzAyIiwidCI6IjZjOGIyOTRlLTVmZjUtNDJiMi1hM2Q3LWMzYmQ3MGE3OWYyNSJ9",
-"fetchedAt": "2026-12-11T04:31:27.940Z",
-"sourceUpdatedAt": "2026-12-10T13:06:58.520Z",
+"fetchedAt": "2026-12-12T04:21:53.286Z",
+"sourceUpdatedAt": "2026-12-11T13:09:45.347Z",
 "query": "SELECT [Contributing Factor Code1], [Contributing Factor1] FROM [DimContribFactor1] (model 1737776)",
 "columns": ["Contributing Factor Code1","Contributing Factor1"],
 "rows": [

@@ -1,8 +1,8 @@
 {
 "source": "Village of Oak Park — Traffic Crash Dashboard (Power BI)",
 "url": "https://app.powerbigov.us/view?r=eyJrIjoiMGVkYjlkYzktMDU4ZS00MDFiLThjYjgtZmFjN2JlZjIzYzAyIiwidCI6IjZjOGIyOTRlLTVmZjUtNDJiMi1hM2Q3LWMzYmQ3MGE3OWYyNSJ9",
-"fetchedAt": "2026-12-11T04:31:28.684Z",
-"sourceUpdatedAt": "2026-12-10T13:06:58.520Z",
+"fetchedAt": "2026-12-12T04:21:53.940Z",
+"sourceUpdatedAt": "2026-12-11T13:09:45.347Z",
 "query": "SELECT [SourceID], [LocationDesc], [GeoX], [GeoY], [X_DD], [Y_DD], [X_GEOCODED], [Y_GEOCODED], [VOPGeoX], [VOPGeoY], [GeoXY_RMS_Coded], [SubmitDttm], [RequestID] FROM [DimGISLatLon] (model 1737776)",
 "columns": ["SourceID","LocationDesc","GeoX","GeoY","X_DD","Y_DD","X_GEOCODED","Y_GEOCODED","VOPGeoX","VOPGeoY","GeoXY_RMS_Coded","SubmitDttm","RequestID"],
 "rows": [
